@@ -2,6 +2,8 @@
 
 # Bilibili 收藏夹视频下载器
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 本项目是一个用于下载 Bilibili 账户下收藏夹内视频的 Python 程序。程序支持自动获取收藏夹列表、选择要下载的收藏夹、选择下载清晰度（支持自动以最高画质下载）、记录下载历史（包括视频标题）等功能，同时使用 FFmpeg 合并 DASH 格式的音视频文件。
 
 ## TODO
