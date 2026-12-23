@@ -125,6 +125,6 @@ python bilifavirousdownload.py
 
 ## 许可证
 
-本项目遵循 [MIT 许可证](LICENSE)。
+本项目中 LongMarch3174 的原创内容采用 [MIT + NO CLAUDE 许可证（MITNC-1.0）](LICENSE)。第三方内容沿用各自的许可条款。
 
 ---
